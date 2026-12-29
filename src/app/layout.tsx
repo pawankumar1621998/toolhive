@@ -214,7 +214,6 @@ export default function RootLayout({
         {/* Preconnect to critical external origins */}
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://fonts.googleapis.com" crossOrigin="anonymous" />
-
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5305880571232016"
      crossorigin="anonymous"></script>
 
