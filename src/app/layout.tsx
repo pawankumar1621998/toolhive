@@ -215,6 +215,14 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://fonts.googleapis.com" crossOrigin="anonymous" />
 
+        {/* Google AdSense */}
+    <Script
+       async
+       strategy="beforeInteractive"
+       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5305880571232016"
+       crossOrigin="anonymous"
+        />
+
         {/* JSON-LD Structured Data for SEO */}
         <Script
           id="ld-website"
